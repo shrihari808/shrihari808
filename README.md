@@ -46,8 +46,6 @@ looking_for: Backend, distributed systems, and applied AI / LLM infrastructure r
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shrihari808&theme=github_dark" width="100%"/>
-
 </div>
 
 ---
@@ -193,6 +191,13 @@ Containerized full-stack football analytics platform pairing a Spring Boot, Post
 ![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
+---
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shrihari808&theme=github_dark" width="100%"/>
+
+</div>
 ---
 
 <div align="center">
