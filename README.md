@@ -11,7 +11,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shrihari808)
 [![Email](https://img.shields.io/badge/Email-Reach_Out-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kshrihari0611@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=shrihari808&style=for-the-badge&color=0B6773&label=PROFILE+VIEWS)
 [![MDPI Paper](https://img.shields.io/badge/MDPI_Sensors-Published_DOI-14B8A6?style=for-the-badge)](https://doi.org/10.3390/s26185781)
 [![PyPI](https://img.shields.io/badge/PyPI-curdrice--v2-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/curdrice-v2/)
 
