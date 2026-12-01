@@ -113,18 +113,17 @@ Peer-reviewed study and ML codebase benchmarking 27 regression and deep sequence
 </td>
 <td width="50%" valign="top">
 
-**🔹 Premier League Stats**
-Containerized full-stack football analytics platform pairing a Spring Boot, PostgreSQL, and Swagger UI REST API with a deployed React web frontend.
+**🔹 Packaged AutoML Engine (`curdrice-v2`)**
+Published Python AutoML package on PyPI automating K-fold cross-validated model selection across linear, tree-based, and gradient boosting estimators behind a concise low-code interface.
 
-*What made it hard:* evolving a standalone Spring Boot CRUD service into a Dockerized, schema-backed multi-tier application with clean REST contracts, OpenAPI docs, and split cloud deployment across Vercel and Render.
+*What made it hard:* turning an exploratory ML benchmarking pipeline into a clean, dependency-isolated PyPI package with reproducible cross-validation defaults and unified CLI/library entry points across 3 estimator families.
 
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyPI](https://img.shields.io/badge/-PyPI_Package-3775A9?style=flat-square&logo=pypi&logoColor=white)
+![AutoML](https://img.shields.io/badge/-AutoML-0B6773?style=flat-square)
 
-[`Live App →`](https://premier-league-stats-flame.vercel.app) · [`View Repo →`](https://github.com/shrihari808/premier-league-stats)
+[`PyPI Release →`](https://pypi.org/project/curdrice-v2/) · [`View Repo (Co-authored) →`](https://github.com/shrihari808/curdrice-auto-ml)
 
 </td>
 </tr>
@@ -134,8 +133,8 @@ Containerized full-stack football analytics platform pairing a Spring Boot, Post
 <summary><b>More projects</b></summary>
 <br/>
 
-**[Packaged AutoML Engine (`curdrice-v2`)](https://pypi.org/project/curdrice-v2/)** ([Source Fork](https://github.com/shrihari808/curdrice-auto-ml)): Co-authored Python package published on PyPI automating K-fold cross-validated model selection across linear, tree, and gradient boosting estimators.
-`Python` `Scikit-Learn` `PyPI`
+**[Premier League Stats](https://github.com/shrihari808/premier-league-stats)** ([Live App](https://premier-league-stats-flame.vercel.app)): Containerized full-stack football analytics platform pairing a Spring Boot, PostgreSQL, and Swagger UI REST API with a deployed React frontend.
+`Java` `Spring Boot` `PostgreSQL` `Docker` `React`
 
 **[Smart IoT Dustbin](https://github.com/shrihari808/Smart-Iot-Dustbin)**: Automated organic vs. recyclable waste classification and hardware segregation system powered by YOLOv8, PyTorch, and Arduino servo control.
 `Python` `YOLOv8` `PyTorch` `Arduino`
