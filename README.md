@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b6773,100:14b8a6&height=200&section=header&text=Shrihari%20Kulkarni&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Applied%20AI%20Engineer&descAlignY=56&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b6773,100:14b8a6&height=200&section=header&text=Shrihari%20Kulkarni&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%7C%20Applied%20AI%20Engineer&descAlignY=56&descSize=18" width="100%"/>
 
 <a href="https://shrihari-kulkarni.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=14B8A6&center=true&vCenter=true&width=640&lines=Shipping+low-latency+.NET+%26+FastAPI+services;Building+multi-agent+RAG+engines+%26+LLM+gateways;SDE+%40+Invendis+%7C+MDPI+Published+Researcher" alt="Typing SVG" /></a>
 
